@@ -1,10 +1,10 @@
-# Stirling PDF 3 Self-Hosted PDF Toolkit: Railway template spec
+# Stirling PDF Self-Hosted PDF Toolkit: Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Stirling PDF 3 Self-Hosted PDF Toolkit** |
+| Name | **Stirling PDF Self-Hosted PDF Toolkit** |
 | Description | 50+ PDF tools in your browser: merge, split, OCR, convert, sign. Login on. (74 chars) |
 | Category | Other |
 | Icon | `https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/stirling-pdf.svg` |

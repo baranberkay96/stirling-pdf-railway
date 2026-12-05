@@ -1,5 +1,5 @@
 {
-  "name": "Stirling PDF 3 Self-Hosted PDF Toolkit",
+  "name": "Stirling PDF Self-Hosted PDF Toolkit",
   "description": "50+ PDF tools in your browser: merge, split, OCR, convert, sign. Login on.",
   "category": "Other",
   "tags": [
@@ -101,5 +101,6 @@
       }
     }
   },
-  "buckets": []
+  "buckets": [],
+  "idSeed": "Stirling PDF 3 Self-Hosted PDF Toolkit"
 }
